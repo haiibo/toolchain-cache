@@ -14,7 +14,7 @@ jobs:
       matrix:
         repo: [lede]
         branch: [master]
-        target: [x86_64, rockchip_armv8, armsr_armv8, ramips_mt7621, mediatek_filogic, qualcommax_ipq60xx]
+        target: [x86_64, armsr_armv8]
 
     env:
       REPO_URL: https://github.com/coolsnowwolf/${{matrix.repo}}

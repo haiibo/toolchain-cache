@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         repo: [immortalwrt, openwrt]
-        branch: [master, openwrt-25.12, openwrt-24.10, openwrt-23.05]
+        branch: [master, openwrt-25.12]
         include:
           - repo: lede
             branch: master
